@@ -1,0 +1,55 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #18181b;
+}
+.container {
+    width: 450px;
+    height: 250px;
+    display: flex;
+    /* الخصائص التالية هي المسؤولة عن التوسيط */
+    justify-content: center; /* التوسيط الأفقي */
+    align-items: center;     /* التوسيط العمودي */
+    
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    border-bottom: grey solid 1px;
+    background: linear-gradient(to right, #18181b , #3f3f46 );
+    box-shadow: 0  5px rgba(235, 18, 18, 0.849); /* تظليل أحمر بسيط */
+}
+
+/* لضمان عدم تأثر التنسيق بكون الزر داخل رابط */
+.container a {
+    text-decoration: none;
+    display: flex;
+}
+
+.download-link {
+    text-decoration: none; /* إزالة الخط تحت الرابط */
+}
+
+.download-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* مسافة بين النص والأيقونة */
+    padding: 12px 24px;
+    background-color: #27272a;
+    color: white;
+    border: 1px solid #3f3f46;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Tajawal', sans-serif;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.download-btn:hover {
+    background-color: #3f3f46;
+}
